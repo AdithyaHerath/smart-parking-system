@@ -53,6 +53,12 @@ npark-web/
 ├── package.json             # Dependencies and scripts
 └── vite.config.ts           # Vite configuration
 ```
+## Project Structure
+
+- `backend/` - Server-side code
+- `web/` - Web application
+- `mobile/` - Mobile application
+- `docs/` - Project documentation
 
 ## ✨ Features
 
